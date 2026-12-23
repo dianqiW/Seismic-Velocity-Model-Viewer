@@ -1,0 +1,29 @@
+# 论文 PDF（版权 + 体积大）
+*.pdf
+
+# 临时压缩包
+*.zip
+
+# WPS 文档
+*.wps
+
+# MATLAB 临时文件
+*.asv
+*.autosave
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 环境与密钥（重要）
+.env
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+
+# 系统与 IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
